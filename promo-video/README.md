@@ -134,6 +134,37 @@ Pick a source whose licence covers a promo video on YouTube:
 The video itself must keep to the rules above: no real song lyrics, titles or artists on screen.
 Instrumental music in the background is fine.
 
+## YouTube Shorts trailer
+
+A 37 s vertical trailer (1080x1920, 60 fps), composition `Short` in `src/short/Short.tsx`. Its
+seven sentences are in `src/data/short.ts`; each beat of the picture starts with its sentence.
+
+1. Voice-over from ElevenLabs, with word times for the captions. The key is read from
+   `ELEVENLABS_API_KEY` in the given `.env` file and never printed:
+
+   ```bash
+   node scripts/short-vo.ts --env <path to .env> --voices
+   node scripts/short-vo.ts --env <path to .env> --voice TX3LPaxmHKxFdv7VOQHJ --model eleven_v4
+   ```
+
+   The first lists the account's quota and voices; the second (voice "Liam", model Eleven v4)
+   writes `public/short/voiceover.mp3` (ignored by git) and `src/data/short-timing.json`, then
+   checks the take with ElevenLabs speech-to-text against the script. Tags like `[excited]` in
+   `src/data/short.ts` set the delivery and stay out of the captions. `--out <name>` writes a
+   trial take to `public/short/<name>.mp3` instead; `--check <file>` checks an existing one.
+2. Render: `npm run render:short` writes `out/lyrichub-short.mp4`. The music file, where it
+   starts and its levels are `SHORT_MUSIC` in `src/data/short.ts`; the file itself stays local in
+   `public/` (ignored by git). The current one, "BIG SHOT" by Toby Fox, is not licensed for this
+   use: YouTube will likely put a Content ID claim on the video.
+3. Loudness for YouTube (about -14 LUFS), with the ffmpeg that Remotion brings along:
+
+   ```bash
+   node_modules/@remotion/compositor-win32-x64-msvc/ffmpeg.exe -i out/lyrichub-short.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11" -ar 48000 -c:a aac -b:a 256k -movflags +faststart out/lyrichub-short-yt.mp4
+   ```
+
+Upload `out/lyrichub-short-yt.mp4`. Captions are burned in, kept clear of the Shorts buttons on
+the right.
+
 ## Where the timing lives
 
 - **Scene lengths:** `durationSec` per scene in `src/data/scenes.ts`. The master timeline,

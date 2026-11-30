@@ -1,0 +1,455 @@
+{
+ "durationSec": 28,
+ "words": [
+  {
+   "text": "Gaming",
+   "start": 0.08,
+   "end": 0.4
+  },
+  {
+   "text": "with",
+   "start": 0.48,
+   "end": 0.56
+  },
+  {
+   "text": "Spotify",
+   "start": 0.64,
+   "end": 1.2
+  },
+  {
+   "text": "on?",
+   "start": 1.28,
+   "end": 1.6
+  },
+  {
+   "text": "Get",
+   "start": 1.76,
+   "end": 1.84
+  },
+  {
+   "text": "the",
+   "start": 1.92,
+   "end": 1.96
+  },
+  {
+   "text": "lyrics",
+   "start": 2,
+   "end": 2.4
+  },
+  {
+   "text": "right",
+   "start": 2.56,
+   "end": 2.72
+  },
+  {
+   "text": "on",
+   "start": 2.8,
+   "end": 2.88
+  },
+  {
+   "text": "top",
+   "start": 3,
+   "end": 3.12
+  },
+  {
+   "text": "of",
+   "start": 3.16,
+   "end": 3.2
+  },
+  {
+   "text": "your",
+   "start": 3.28,
+   "end": 3.36
+  },
+  {
+   "text": "game!",
+   "start": 3.56,
+   "end": 3.92
+  },
+  {
+   "text": "LyricHub",
+   "start": 4.16,
+   "end": 4.64
+  },
+  {
+   "text": "is",
+   "start": 4.72,
+   "end": 4.8
+  },
+  {
+   "text": "a",
+   "start": 4.96,
+   "end": 5.04
+  },
+  {
+   "text": "karaoke",
+   "start": 5.12,
+   "end": 5.52
+  },
+  {
+   "text": "overlay:",
+   "start": 5.6,
+   "end": 6.32
+  },
+  {
+   "text": "synced",
+   "start": 6.4,
+   "end": 6.56
+  },
+  {
+   "text": "lyrics",
+   "start": 6.64,
+   "end": 6.96
+  },
+  {
+   "text": "that",
+   "start": 7.08,
+   "end": 7.2
+  },
+  {
+   "text": "fill",
+   "start": 7.28,
+   "end": 7.36
+  },
+  {
+   "text": "in",
+   "start": 7.44,
+   "end": 7.68
+  },
+  {
+   "text": "as",
+   "start": 7.76,
+   "end": 7.84
+  },
+  {
+   "text": "they're",
+   "start": 7.893,
+   "end": 8
+  },
+  {
+   "text": "sung.",
+   "start": 8.08,
+   "end": 8.64
+  },
+  {
+   "text": "It",
+   "start": 8.777,
+   "end": 8.8
+  },
+  {
+   "text": "stays",
+   "start": 8.88,
+   "end": 9.04
+  },
+  {
+   "text": "on",
+   "start": 9.12,
+   "end": 9.28
+  },
+  {
+   "text": "top,",
+   "start": 9.44,
+   "end": 9.68
+  },
+  {
+   "text": "and",
+   "start": 9.76,
+   "end": 9.84
+  },
+  {
+   "text": "every",
+   "start": 9.92,
+   "end": 10.16
+  },
+  {
+   "text": "click",
+   "start": 10.24,
+   "end": 10.48
+  },
+  {
+   "text": "goes",
+   "start": 10.52,
+   "end": 10.8
+  },
+  {
+   "text": "straight",
+   "start": 10.88,
+   "end": 11.12
+  },
+  {
+   "text": "through",
+   "start": 11.2,
+   "end": 11.28
+  },
+  {
+   "text": "to",
+   "start": 11.32,
+   "end": 11.36
+  },
+  {
+   "text": "your",
+   "start": 11.44,
+   "end": 11.52
+  },
+  {
+   "text": "game.",
+   "start": 11.68,
+   "end": 12.16
+  },
+  {
+   "text": "Add",
+   "start": 12.24,
+   "end": 12.32
+  },
+  {
+   "text": "the",
+   "start": 12.4,
+   "end": 12.48
+  },
+  {
+   "text": "free",
+   "start": 12.56,
+   "end": 12.64
+  },
+  {
+   "text": "Align",
+   "start": 12.72,
+   "end": 13.04
+  },
+  {
+   "text": "plugin,",
+   "start": 13.24,
+   "end": 13.48
+  },
+  {
+   "text": "and",
+   "start": 13.52,
+   "end": 13.76
+  },
+  {
+   "text": "every",
+   "start": 13.84,
+   "end": 14.08
+  },
+  {
+   "text": "word",
+   "start": 14.16,
+   "end": 14.4
+  },
+  {
+   "text": "lights",
+   "start": 14.56,
+   "end": 14.8
+  },
+  {
+   "text": "up",
+   "start": 14.88,
+   "end": 14.96
+  },
+  {
+   "text": "with",
+   "start": 15,
+   "end": 15.04
+  },
+  {
+   "text": "the",
+   "start": 15.08,
+   "end": 15.12
+  },
+  {
+   "text": "voice.",
+   "start": 15.2,
+   "end": 15.92
+  },
+  {
+   "text": "Japanese,",
+   "start": 16,
+   "end": 16.64
+  },
+  {
+   "text": "Korean,",
+   "start": 16.72,
+   "end": 17.28
+  },
+  {
+   "text": "Chinese",
+   "start": 17.48,
+   "end": 17.68
+  },
+  {
+   "text": "or",
+   "start": 17.76,
+   "end": 17.84
+  },
+  {
+   "text": "Russian?",
+   "start": 18,
+   "end": 18.48
+  },
+  {
+   "text": "One",
+   "start": 18.56,
+   "end": 18.72
+  },
+  {
+   "text": "hotkey",
+   "start": 18.8,
+   "end": 19.2
+  },
+  {
+   "text": "turns",
+   "start": 19.32,
+   "end": 19.48
+  },
+  {
+   "text": "them",
+   "start": 19.52,
+   "end": 19.6
+  },
+  {
+   "text": "into",
+   "start": 19.72,
+   "end": 19.84
+  },
+  {
+   "text": "Latin",
+   "start": 19.92,
+   "end": 20.16
+  },
+  {
+   "text": "letters.",
+   "start": 20.24,
+   "end": 20.88
+  },
+  {
+   "text": "Plus",
+   "start": 21.086,
+   "end": 21.12
+  },
+  {
+   "text": "a",
+   "start": 21.2,
+   "end": 21.24
+  },
+  {
+   "text": "spot",
+   "start": 21.28,
+   "end": 21.52
+  },
+  {
+   "text": "per",
+   "start": 21.6,
+   "end": 21.68
+  },
+  {
+   "text": "game,",
+   "start": 21.76,
+   "end": 22.24
+  },
+  {
+   "text": "gamepad",
+   "start": 22.36,
+   "end": 22.64
+  },
+  {
+   "text": "buttons,",
+   "start": 22.72,
+   "end": 23.2
+  },
+  {
+   "text": "and",
+   "start": 23.32,
+   "end": 23.44
+  },
+  {
+   "text": "an",
+   "start": 23.52,
+   "end": 23.6
+  },
+  {
+   "text": "OBS",
+   "start": 23.68,
+   "end": 24.16
+  },
+  {
+   "text": "source",
+   "start": 24.28,
+   "end": 24.4
+  },
+  {
+   "text": "for",
+   "start": 24.48,
+   "end": 24.56
+  },
+  {
+   "text": "your",
+   "start": 24.64,
+   "end": 24.72
+  },
+  {
+   "text": "stream.",
+   "start": 24.88,
+   "end": 25.36
+  },
+  {
+   "text": "LyricHub.",
+   "start": 25.44,
+   "end": 26.24
+  },
+  {
+   "text": "Free",
+   "start": 26.32,
+   "end": 26.4
+  },
+  {
+   "text": "for",
+   "start": 26.48,
+   "end": 26.56
+  },
+  {
+   "text": "Windows,",
+   "start": 26.64,
+   "end": 27.12
+  },
+  {
+   "text": "on",
+   "start": 27.2,
+   "end": 27.28
+  },
+  {
+   "text": "GitHub!",
+   "start": 27.36,
+   "end": 28
+  }
+ ],
+ "beats": [
+  {
+   "start": 0.08,
+   "end": 3.92
+  },
+  {
+   "start": 4.16,
+   "end": 8.64
+  },
+  {
+   "start": 8.777,
+   "end": 12.16
+  },
+  {
+   "start": 12.24,
+   "end": 15.92
+  },
+  {
+   "start": 16,
+   "end": 20.88
+  },
+  {
+   "start": 21.086,
+   "end": 25.36
+  },
+  {
+   "start": 25.44,
+   "end": 28
+  }
+ ]
+}

@@ -9,6 +9,8 @@ import { S01Hook, S02What, S03Setup } from "./scenes/Intro";
 import { S09Layouts, S10Appearance, S11Sync, S12Romaji, S13Settings, S14Tests, S15Outro } from "./scenes/More";
 import { BackgroundMusic } from "./music";
 import { Thumbnail } from "./Thumbnail";
+import { SHORT_FPS, SHORT_HEIGHT, SHORT_WIDTH } from "./data/short";
+import { SHORT_DURATION_SEC, Short } from "./short/Short";
 import { EMPTY_TIMELINE, sceneDurations, sceneVoFile, singleVoFile, timeline, type Timeline } from "./vo";
 
 export const SCENE_COMPONENTS: Record<string, React.FC> = {
@@ -75,6 +77,14 @@ export const Root: React.FC = () => (
       }}
     />
     <Still id="Thumbnail" component={Thumbnail} width={WIDTH} height={HEIGHT} />
+    <Composition
+      id="Short"
+      component={Short}
+      fps={SHORT_FPS}
+      width={SHORT_WIDTH}
+      height={SHORT_HEIGHT}
+      durationInFrames={Math.round(SHORT_DURATION_SEC * SHORT_FPS)}
+    />
     <Folder name="Scenes">
       {SCENES.map((s, i) => (
         <Composition
